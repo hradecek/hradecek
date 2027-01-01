@@ -16,7 +16,7 @@
   <circle cx="40" cy="18.5" r="6" fill="#ffbd2e"/>
   <circle cx="60" cy="18.5" r="6" fill="#27c93f"/>
   <text x="450" y="23" text-anchor="middle" class="title">ivo@brno: ~</text>
-  <text x="880" y="23" text-anchor="end" class="title">updated 2026-12-31</text>
+  <text x="880" y="23" text-anchor="end" class="title">updated 2027-01-01</text>
   <text x="32" y="84" class="prompt">$</text>
   <text x="56" y="84" class="cmd">git shortlog --since="1 year ago"</text>
   <text x="32" y="124" class="dim">contributions</text>
@@ -26,21 +26,21 @@
   <text x="222" y="154" class="out">2026-10-01</text>
   <text x="362" y="154" class="dim">108 contributions</text>
   <text x="32" y="198" class="dim">per year</text>
-  <text x="222" y="198" class="out">2022</text>
-  <rect x="282" y="183" width="3" height="18" rx="2" fill="#3fb950"/>
-  <text x="297" y="198" class="dim">16</text>
-  <text x="222" y="224" class="out">2023</text>
-  <rect x="282" y="209" width="8" height="18" rx="2" fill="#3fb950"/>
-  <text x="302" y="224" class="dim">36</text>
-  <text x="222" y="250" class="out">2024</text>
-  <rect x="282" y="235" width="61" height="18" rx="2" fill="#3fb950"/>
-  <text x="355" y="250" class="dim">283</text>
-  <text x="222" y="276" class="out">2025</text>
-  <rect x="282" y="261" width="122" height="18" rx="2" fill="#3fb950"/>
-  <text x="416" y="276" class="dim">563</text>
-  <text x="222" y="302" class="out">2026</text>
-  <rect x="282" y="287" width="508" height="18" rx="2" fill="#3fb950"/>
-  <text x="802" y="302" class="dim">2,353</text>
+  <text x="222" y="198" class="out">2023</text>
+  <rect x="282" y="183" width="8" height="18" rx="2" fill="#3fb950"/>
+  <text x="302" y="198" class="dim">36</text>
+  <text x="222" y="224" class="out">2024</text>
+  <rect x="282" y="209" width="61" height="18" rx="2" fill="#3fb950"/>
+  <text x="355" y="224" class="dim">283</text>
+  <text x="222" y="250" class="out">2025</text>
+  <rect x="282" y="235" width="122" height="18" rx="2" fill="#3fb950"/>
+  <text x="416" y="250" class="dim">563</text>
+  <text x="222" y="276" class="out">2026</text>
+  <rect x="282" y="261" width="508" height="18" rx="2" fill="#3fb950"/>
+  <text x="802" y="276" class="dim">2,353</text>
+  <text x="222" y="302" class="out">2027</text>
+  <rect x="282" y="287" width="0" height="18" rx="2" fill="#3fb950"/>
+  <text x="294" y="302" class="dim">0</text>
   <text x="32" y="406" class="dim">weekdays</text>
   <text x="222" y="344" class="tiny">427</text>
   <rect x="222" y="364" width="44" height="46" rx="2" fill="#3fb950"/>
